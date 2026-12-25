@@ -1,4 +1,4 @@
-FROM appwrite/appwrite:0.8.0
+FROM appwrite/appwrite:2.8.1@sha256:714c4b9cbd0b5d5566f66b563bb85ede027b6c4b82ad5f4e3830ca70479d37de
 
 LABEL maintainer="team@appwrite.io"
 
